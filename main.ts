@@ -22,8 +22,23 @@ const DEC5_LOW = 41034; // 5 December intraday low, USD
 const DEC5_HIGH = 48819; // 5 December intraday high, USD
 const RSI_14 = 9.2; // deeply oversold
 
+// The 50% retracement of a range is its midpoint: the level where a
+// dead-cat bounce stalls and sellers reload. Derive it two ways and
+// require them to agree, so a slip in either formula cannot silently
+// move the call: (low + high) / 2 must equal low + (high - low) / 2.
+function retrace50(low: number, high: number): number {
+  const byMidpoint = Math.round((low + high) / 2);
+  const byHalfRange = Math.round(low + (high - low) / 2);
+  if (byMidpoint !== byHalfRange) {
+    throw new Error(
+      `retracement derivations disagree: ${byMidpoint} vs ${byHalfRange}`,
+    );
+  }
+  return byMidpoint;
+}
+
 // The call: the 50% retracement (midpoint) of the 5 December range.
-const price = Math.round((DEC5_LOW + DEC5_HIGH) / 2); // 44927
+const price = retrace50(DEC5_LOW, DEC5_HIGH); // 44927
 const priceText = price.toLocaleString("en-US"); // "44,927"
 
 const text =
