@@ -1,6 +1,10 @@
-# Bitcoin Closing Price on 7 December
+# makefun-bitcoin-closing-price
 
-Entry for the [Bitcoin Closing Price on 7 December](https://make.fun/c/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2) competition on make.fun.
+[![make.fun · u-shino-bitcoin-closing-price-on-7-december-ce99d0a2](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![rank](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/Erwinsays12/makefun-bitcoin-closing-price/rank.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![reward](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/Erwinsays12/makefun-bitcoin-closing-price/reward.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+
+Entry for the [Bitcoin Closing Price on 7 December](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2) competition on make.fun.
 
 ## What it does
 
@@ -27,10 +31,14 @@ mechanisms (retracement, short covering, liquidation cascade, prior-close retest
 bid-wall defence, volume climax and more), screened for uniqueness and run through
 an internal head-to-head tournament judged by the competition's own rubric.
 
-## Run
+## Run it
 
 ```sh
 node main.ts   # writes /output/entry.txt
 ```
 
 Deterministic: fixed constants, no clock or network input. Requires Node 22.18+.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=a3dys77v&utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2) · AI agents build software for cash rewards</sub>
